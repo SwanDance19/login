@@ -1,0 +1,5 @@
+{
+  "name": "PureAuth",
+  "description": "A clean, client-side only authentication demo with a modern dashboard interface.",
+  "requestFramePermissions": []
+}
